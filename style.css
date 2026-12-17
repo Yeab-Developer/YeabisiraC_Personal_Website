@@ -1,0 +1,258 @@
+/* GENERAL PAGE STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    background-color: darkslategray;
+    padding: 20px 40px;
+}
+
+header h1 {
+    color: cyan;
+    font-size: 28px;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background-color: #101a2b;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #25344b;
+}
+
+.logo {
+    color: #62e6f2;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #edf4ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #62e6f2;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* MAIN CONTENT STYLING */
+main {
+    padding: 40px;
+}
+
+/* HOME SECTION */
+.hero {
+    min-height: 550px;
+    padding: 120px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: radial-gradient(circle at 80% 30%, 
+                rgba(98, 230, 242,0.12), transparent 35%);
+}
+
+.subtitle {
+    color: #62e6f2;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #62e6f2;
+}
+
+.hero h2 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background-color: #62e6f2;
+    color: #080d18;
+    border: none;
+    border-radius: none;
+    padding: 12px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #a78bfa;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 80px 10%;
+}
+
+.section h2 {
+    color: #62e6f2;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* CONTENT CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.content-card {
+    background-color: #101a2b;
+    border: 1px solid #25344b;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.content-card:hover {
+    border-color: #62e6f2;
+    transform: translateY(-5px);
+}
+
+.content-card h3 {
+    color: #a78bfa;
+    margin-bottom: 12px;
+}
+
+/* ACTIVITIES */
+.activity-list {
+    padding-left: 25px;
+}
+
+.activity-list li {
+    margin-bottom: 12px;
+}
+
+/* CONTACT FORM */
+form {
+    max-width: 600px;
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+form input, form textarea {
+    padding: 13px;
+    background-color: #101a2b;
+    color: white;
+    border: 1px solid #25344b;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+form input:focus, form textarea:focus {
+    outline: none;
+    border-color: #62e6f2;
+}
+
+form button {
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #101a2b;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #25344b;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #101a2b;
+        padding: 20px 7%;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        padding: 90px 7%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+}
+

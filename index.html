@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Yeabisira Challachew | My Personal Website</title>
+
+        <!-- Connect external CSS-->
+         <link rel="stylesheet" href="style.css">
+
+        <!-- Connect external JavaScript-->
+         <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <!-- Navigation -->
+         <header>
+            <h1>Yeabisira</h1>
+            <nav class="navbar container">
+
+                <a href="#home" class="logo">Y.C<span>.</span></a>
+
+                <button class="menu-toggle" id="menuToggle">☰</button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#interests">Interests</a></li>
+                    <li><a href="#activities">Activities</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+         </header>
+
+         <!-- Home Section -->
+          <main>
+          <section id="home" class="hero">
+            <p class="subtitle">WELCOME TO MY PERSONAL WEBSITE.</p>
+
+            <h1>Hello! I'm <span>Yeabisira Challachew</span></h1>
+            <h2>Software Engineering Student</h2>
+            <h2>Curious mind, Future Software Engineer.</h2>
+
+            <p>
+                Welcome to my personal space on the web!
+                I enjoy learning technology, creating digital experiences, and exploring new ideas and problem solving.
+            </p>
+
+            <a href="#about" class="btn">Get to Know Me<span>↗</span></a>
+            <hr>
+            <a href="#contact" class="btn">Get in touch</a>
+          </section>
+
+          <!-- About Me Section -->
+           <section id="about" class="section">
+             <h2>About Me</h2>
+            <div class="content-card">
+            <p class="card-kicker">Introduction</p>
+           
+           <h3>Learning today. Creating tomorrow.</h3>
+            <p>
+                My name is Yeabisira Challachew, and I am third-year Software Engineering student at 
+                Bahir Dar University, Ethiopia.
+            </p>
+
+            <p>
+                I am passionate about technology, programming, creativity and enjoy learning
+                how digital ideas can become useful solutions. And also I'm interested in understanding
+                how softwareis designed and built, and I'm developing my skills stepby step.
+                This website is my personal space to introduce myself, shares what I'm learning, interesting, 
+                activities, ways to contact me and document my progress.
+            </p>
+           </section>
+
+           <!-- Education Section -->
+            <section id="education" class="section">
+                <p>MY JOURNEY</p>
+                <h2>My Education</h2>
+                <div class="content-card">
+                    <p class="card-kicker">CURRENT STUDIES</p>
+                    <h3>Software Engineering, Bahir Dar University</h3>
+                    <p>Academic Level: Third-Year Student,</p>
+                    <p>Location: Bahir Dar, Ethiopia.</p>
+                    <p>I'm studying the foundation of software engineering and building my knowledge of programming, my understanding of software development, and web technologies.</p>
+                    <span class="tag">In Progress</span>
+                </div>
+            </section>
+
+            <!-- Interests Section -->
+             <section id="interests" class="section">
+                <h2>My Interests</h2>
+                <p>My Interestes</p>
+                <div class="card-container">
+                    <div class="content-card">
+                        <h3>Web Development</h3>
+                        <p>
+                            Learning HTML, CSS, JavaScript, React, Angular, Vue.js, Next.js, 
+                            Node.js, PHP, Laravel, Python, Django, MySQL, Git and GitHub,
+                            Docker, Figma.... and Creating professional and attractive websites. 
+                        </p>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Mobile App Development</h3>
+                        <p>
+                            Exploring how mobile applications are designed and develop.
+                        </p>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Security Testing</h3>
+                        <p>
+                            Learning how to identify software weaknesses and improve security responsibly.
+                        </p>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Project Design and Manager</h3>
+                        <p>
+                            Planning and designing useful software projects and managing how it works.
+                        </p>
+                    </div>
+
+                </div>
+             </section>
+
+             <!-- Activities Section -->
+              <section id="activities" class="section">
+                <h2>My Activities</h2>
+                <ul class="activity-card">
+                    <li>Practising HTML, CSS, JavaScript.</li>
+                    <li>Learning React, Angular, Vue.js, Next.js and familiarize front-end frameworks.</li>
+                    <li>Learning PHP, Laravel, Node.js and server-side programming.</li>
+                    <li>Practising both client-side and server-side languages and frameworks by doing project.</li>
+                    <li>Exploring mobile application development.</li>
+                    <li>Studying software security concept.</li>
+                    <li>Planning, designing and managing software projects.</li>
+                </ul>
+              </section>
+
+              <!-- Contact Section -->
+               <section id="contact" class="section">
+                <h2>Contact Me</h2>
+
+                <p>
+                    Have a question, an idea, or a chance to collaborate?
+                    You can use the form below to send me a message.
+                </p>
+                <p>Add your real email or social links here when you are ready to share them.</p>
+
+                <form action="#" method="POST" id="contactForm">
+                    
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" raws="5" placeholder="Write your message" required></textarea>
+
+                    <button type="submit" class="btn">Send Message<span>↗</span></button>
+
+                </form>
+               </section>
+
+               <!-- footer -->
+                <footer>
+                    <p>Designed & built by Yeabisira Challachew</p> 
+                    <a href="#home" class="back-top">Back to top ↑</a>
+                    <div class="container copyright">© <span id="currentYear"></span> Yeabisira Challachew. All rights reserved.</div>
+                </footer>
+    </body>
+</html>
